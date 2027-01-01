@@ -1,0 +1,26 @@
+DD PAUSE STUDIO GH — PRODUCTION SETUP
+
+Intended domain: ddpausestudiogh.com (not registered or connected)
+Currency: GHS. Intended gateway: Paystack. Intended methods: MTN Mobile Money, Mastercard and Visa, subject to merchant approval and availability.
+WhatsApp supplied in latest brief: +233532380557 — verify before launch.
+
+1. Register the domain in the studio owner's account if available; purchase hosting.
+2. Install WordPress + WooCommerce or build an equivalent secure backend.
+3. Recreate this visual design, keeping the supplied artwork and DD Pause logo.
+4. Configure Ghana/GHS, business email, policies and full beat licence agreements.
+5. Add beats as downloadable products; store paid masters/stems privately.
+6. Install official Paystack WooCommerce integration. Start in test mode and configure webhooks.
+7. Test mobile money and card flows, including successful, failed, cancelled and delayed payments.
+8. Deliver downloads only after server-side payment verification. Never expose secret keys in front-end code.
+9. Add secure login, admin roles, order database, revenue reporting and download history.
+10. Connect the newsletter form to a permission-based email provider with unsubscribe handling.
+11. Publish privacy, terms, refund and licence policies; test mobile and desktop before launch.
+
+Official references:
+HostAfrica WooCommerce: https://www.hostafrica.com.gh/hosting/woocommerce-hosting/
+HostAfrica domains: https://www.hostafrica.com.gh/domains/
+Paystack WooCommerce: https://woocommerce.com/document/paystack/
+Paystack support: https://support.paystack.com/en/articles/2124162
+Paystack WordPress plugin: https://wordpress.org/plugins/woo-paystack/
+
+This package is a static front-end starter. It does not register a domain, buy hosting, create Gmail accounts, connect Paystack, process payments, permanently store beat uploads, send campaigns or create real accounts.
